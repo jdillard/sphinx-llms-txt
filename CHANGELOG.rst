@@ -1,8 +1,8 @@
 Changelog
 =========
 
-Unreleased
-----------
+0.8.0
+-----
 
 - Deprecated in favor of `sphinx-llm <https://github.com/NVIDIA/sphinx-llm>`_.
 - Fixed warnings when processing standard docutils include files in include directives.
