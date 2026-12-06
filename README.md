@@ -1,5 +1,9 @@
 # Sphinx llms.txt generator
 
+> [!WARNING]
+> **This package is deprecated.** Use [sphinx-llm](https://github.com/NVIDIA/sphinx-llm) instead.
+> No new features will be added; only critical fixes may be released.
+
 A Sphinx extension that generates a summary `llms.txt` file and a single combined documentation `llms-full.txt` file.
 
 [![PyPI version](https://img.shields.io/pypi/v/sphinx-llms-txt.svg)](https://pypi.python.org/pypi/sphinx-llms-txt)
