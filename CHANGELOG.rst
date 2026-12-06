@@ -4,6 +4,7 @@ Changelog
 Unreleased
 ----------
 
+- Deprecated in favor of `sphinx-llm <https://github.com/NVIDIA/sphinx-llm>`_.
 - Fixed warnings when processing standard docutils include files in include directives.
   `#75 <https://github.com/jdillard/sphinx-llms-txt/pull/75>`_
 

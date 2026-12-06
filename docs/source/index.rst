@@ -1,6 +1,11 @@
 Sphinx llms.txt Generator
 =========================
 
+.. warning::
+
+   **sphinx-llms-txt is deprecated.** Use `sphinx-llm <https://github.com/NVIDIA/sphinx-llm>`_ instead.
+   No new features will be added; only critical fixes may be released.
+
 A `Sphinx`_ extension that generates a summary ``llms.txt`` file, written in Markdown, and a single combined documentation ``llms-full.txt`` file, written in reStructuredText.
 
 |PyPI version| |Conda Version| |Downloads| |Parallel Safe| |GitHub Stars|
@@ -25,11 +30,6 @@ Highlights
 **Customizable When Needed**
    Filter content, include source code files, or integrate with alternative output formats like Markdown for even better LLM compatibility.
    See :doc:`getting-started` for output format options and :doc:`configuration-values` for all settings.
-
-.. seealso::
-
-   For better default output without configuration, see `sphinx-llm <https://github.com/NVIDIA/sphinx-llm>`_ from NVIDIA.
-   sphinx-llms-txt is best when customized with alternative output formats, content filtering, or source code inclusion.
 
 .. toctree::
    :maxdepth: 2
